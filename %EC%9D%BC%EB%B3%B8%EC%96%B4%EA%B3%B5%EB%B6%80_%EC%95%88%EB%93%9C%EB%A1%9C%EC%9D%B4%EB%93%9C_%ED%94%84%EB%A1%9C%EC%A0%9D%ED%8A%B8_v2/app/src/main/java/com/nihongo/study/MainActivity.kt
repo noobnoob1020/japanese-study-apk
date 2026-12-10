@@ -91,7 +91,13 @@ private fun JapaneseStudyApp(speak: (String) -> Unit) {
     var quizIndex by remember { mutableIntStateOf(prefs.getInt("quizIndex", 0)) }
     var selected by remember { mutableStateOf("") }
     var graded by remember { mutableStateOf(false) }
-    var correctCount by remember { mutableIntStateOf(prefs.getInt("correct", 0)) }
+    var correctCount by remember {
+    mutableIntStateOf(prefs.getInt("correct", 0))
+}
+
+var streak by remember {
+    mutableIntStateOf(prefs.getInt("streak", 0))
+}
     var wrongAnswers by remember { mutableStateOf(prefs.getStringSet("wrongAnswers", emptySet())?.toSet() ?: emptySet()) }
     var kanaMode by remember { mutableStateOf("히라가나") }
     var grammarIndex by remember { mutableIntStateOf(0) }
