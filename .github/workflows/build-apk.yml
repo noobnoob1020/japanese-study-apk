@@ -1,4 +1,3 @@
-
 name: Build Japanese Study APK
 
 on:
@@ -38,3 +37,4 @@ jobs:
         with:
           name: japanese-study-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+          
