@@ -102,7 +102,6 @@ var streak by remember {
     var kanaMode by remember { mutableStateOf("히라가나") }
     var grammarIndex by remember { mutableIntStateOf(0) }
     var conversationIndex by remember { mutableIntStateOf(0) }
-    var streak by remember { mutableIntStateOf(prefs.getInt("streak", 0)) }
     var lastDate by remember { mutableStateOf(prefs.getString("lastDate", "") ?: "") }
 
     fun complete(name: String) {
@@ -195,7 +194,7 @@ var streak by remember {
                                 Text("오늘의 일본어 공부를 시작해 볼까요?", color = Ink)
                                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                                     Stat("⭐ $points", "획득 포인트")
-                                    Stat("🔥 $streak일", "연속 출석")
+                                    Stat("🔥 ${streak}일", "연속 출석")
                                     Stat("📚 ${completed.size}/5", "완료 코스")
                                 }
                             }
@@ -336,8 +335,8 @@ var streak by remember {
                         Card(colors = CardDefaults.cardColors(containerColor = PalePink)) {
                             Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 Text("⭐ $points 포인트", fontSize = 25.sp, fontWeight = FontWeight.Bold, color = Ink)
-                                Text("🔥 연속 출석 $streak일")
-                                Text("🏆 누적 정답 $correctCount개")
+                                Text("🔥 연속 출석 ${streak}일")
+                                Text("🏆 누적 정답 ${correctCount}개")
                                 Text("📚 완료한 코스 ${completed.size}개")
                             }
                         }
