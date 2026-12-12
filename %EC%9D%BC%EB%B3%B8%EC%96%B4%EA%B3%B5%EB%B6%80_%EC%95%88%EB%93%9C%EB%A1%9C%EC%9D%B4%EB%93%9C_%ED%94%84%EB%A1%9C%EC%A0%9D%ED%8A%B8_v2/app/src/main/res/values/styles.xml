@@ -1,8 +1,0 @@
-<resources>
-    <style name="Theme.JapaneseStudy" parent="android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:fontFamily">sans</item>
-        <item name="android:statusBarColor">#FFF7FA</item>
-        <item name="android:navigationBarColor">#FFF7FA</item>
-        <item name="android:windowLightStatusBar">true</item>
-    </style>
-</resources>
